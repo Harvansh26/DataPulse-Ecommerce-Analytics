@@ -358,79 +358,29 @@ The analysis highlights opportunities to improve customer retention, monitor del
 
 ## 7. Project Structure
 
-
-
 ```text
-
 DataPulse/
-
-â”‚
-
-â”œâ”€â”€ data/
-
-â”‚   â””â”€â”€ raw/                  # Local raw datasets (not tracked by Git)
-
-â”‚
-
-â”œâ”€â”€ dbt/                      # dbt project directory
-
-â”‚
-
-â”œâ”€â”€ docs/
-
-â”‚   â””â”€â”€ data_inspection_report.txt
-
-â”‚
-
-â”œâ”€â”€ powerbi/
-
-â”‚   â””â”€â”€ DataPulse.pbix
-
-â”‚
-
-â”œâ”€â”€ screenshots/
-
-â”‚   â”œâ”€â”€ executive_dashboard.png
-
-â”‚   â”œâ”€â”€ customer_intelligence.png
-
-â”‚   â”œâ”€â”€ delivery_operations.png
-
-â”‚   â””â”€â”€ product_payment_insights.png
-
-â”‚
-
-â”œâ”€â”€ sql/
-
-â”‚   â””â”€â”€ analytics_views.sql
-
-â”‚
-
-â”œâ”€â”€ src/
-
-â”‚   â”œâ”€â”€ inspect_data.py
-
-â”‚   â””â”€â”€ load_data.py
-
-â”‚
-
-â”œâ”€â”€ tests/
-
-â”‚
-
-â”œâ”€â”€ .env                      # Local configuration (not tracked)
-
-â”œâ”€â”€ .gitignore
-
-â””â”€â”€ README.md
-
-```
-
-
-
----
-
-
+|-- data/
+|   |-- raw/
+|-- dbt/
+|-- docs/
+|   |-- data_inspection_report.txt
+|-- powerbi/
+|   |-- DataPulse.pbix
+|-- screenshots/
+|   |-- executive_dashboard.png
+|   |-- customer_intelligence.png
+|   |-- delivery_operations.png
+|   |-- product_payment_insights.png
+|-- sql/
+|   |-- analytics_views.sql
+|-- src/
+|   |-- inspect_data.py
+|   |-- load_data.py
+|-- tests/
+|-- .gitignore
+|-- README.md
+``
 
 ## 8. Analytical Techniques Implemented
 
@@ -751,5 +701,8 @@ Project: [DataPulse â€“ E-Commerce Analytics](https://github.com/Harvansh26
 
 
 *DataPulse â€” Turning transactional data into business intelligence.*
+
+
+
 
 
