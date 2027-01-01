@@ -1,16 +1,12 @@
-﻿# DataPulse | End-to-End E-Commerce Analytics & Business Intelligence Platform
+\# DataPulse | End-to-End E-Commerce Analytics \& Business Intelligence Platform
 
 
 
-### Turning E-Commerce Transactional Data into Actionable Business Insights
+\### Transforming raw e-commerce data into actionable business insights using Python, PostgreSQL and Power BI.
 
 
 
-**DataPulse** is an end-to-end Business Intelligence and Analytics platform developed using Python, PostgreSQL and Microsoft Power BI. The project analyzes the Brazilian E-Commerce Public Dataset by Olist to understand business performance across revenue, customer behaviour, product categories, payment methods and delivery operations.
-
-
-
-The solution transforms raw transactional data into structured analytical datasets and interactive dashboards, enabling business stakeholders to monitor performance, identify operational challenges and make data-driven decisions.
+DataPulse is an end-to-end Business Intelligence and Analytics project built using the \*\*Brazilian E-Commerce Public Dataset by Olist\*\*. It transforms raw transactional data into structured analytical datasets and interactive dashboards to help understand business performance, customer behaviour, product sales, payment patterns and delivery operations.
 
 
 
@@ -18,11 +14,11 @@ The solution transforms raw transactional data into structured analytical datase
 
 
 
-## 1. Business Problem
+\## 1. Business Problem
 
 
 
-E-commerce businesses generate large volumes of data through customer transactions, product purchases, payment activities and order deliveries. However, raw transactional data alone does not provide a clear understanding of business performance.
+E-commerce businesses generate large volumes of transactional data through customer purchases, product sales, payments and order deliveries. However, raw data alone does not provide a clear picture of business performance.
 
 
 
@@ -32,87 +28,25 @@ Business stakeholders need answers to important questions:
 
 \- Which product categories generate the highest revenue?
 
-\- How many customers return to make repeat purchases?
+\- How many customers make repeat purchases?
 
-\- Which customer segments contribute most to business revenue?
+\- Which customer segments contribute the most revenue?
 
-\- Are orders being delivered within the estimated delivery dates?
+\- Are orders reaching customers within their estimated delivery dates?
 
 \- Which geographical regions experience the highest delivery delays?
 
 \- Which payment methods are most frequently used?
 
-\- How does revenue and delivery performance change over time?
+\- How do revenue and delivery performance change over time?
 
 
 
-Without a structured analytics solution, identifying these patterns requires manually examining multiple datasets and performing repetitive analysis.
+Without a centralized analytics solution, answering these questions requires manually examining multiple datasets and performing repetitive analysis.
 
 
 
-**The objective was to build a centralized analytics platform that converts raw e-commerce data into meaningful business insights and supports better business decision-making.**
-
-
-
-\---
-
-
-
-## 2. Project Solution
-
-
-
-To address these challenges, I developed DataPulse using a structured data analytics workflow.
-
-
-
-The project combines Python-based data inspection, PostgreSQL-based data management and SQL analytics, and Power BI-based business intelligence.
-
-
-
-### Data Analytics Workflow
-
-
-
-**Stage 1 â€“ Data Inspection and Preparation**
-
-
-
-\- Used Python and Pandas to inspect the available datasets.
-
-\- Examined dataset structures, column information and data quality.
-
-\- Developed Python scripts for data inspection and loading.
-
-
-
-**Stage 2 â€“ Database Management and SQL Analytics**
-
-
-
-\- Imported the Olist datasets into PostgreSQL.
-
-\- Organized raw datasets under a dedicated database schema.
-
-\- Developed SQL queries using joins, aggregations, filtering, conditional logic and window functions.
-
-\- Created analytical views to support customer, product, payment, revenue and delivery analysis.
-
-\- Implemented RFM-based customer segmentation.
-
-
-
-**Stage 3 â€“ Business Intelligence and Visualization**
-
-
-
-\- Connected PostgreSQL analytical views to Power BI.
-
-\- Developed DAX measures for key business performance indicators.
-
-\- Designed four interactive dashboard pages.
-
-\- Used charts, KPI cards, filters and slicers to make business insights accessible.
+\*\*The business objective was to build a centralized analytics platform that converts raw e-commerce data into meaningful insights and supports data-driven decision-making.\*\*
 
 
 
@@ -120,11 +54,43 @@ The project combines Python-based data inspection, PostgreSQL-based data managem
 
 
 
-## 3. Technology Stack
+\## 2. Project Solution
 
 
 
-| Technology | Role in the Project |
+DataPulse addresses this problem through a structured analytics workflow that combines Python, PostgreSQL and Power BI.
+
+
+
+The project follows an end-to-end data pipeline:
+
+
+
+1\. \*\*Data Inspection:\*\* Examined the Olist datasets to understand their structure, columns, relationships and data quality.
+
+2\. \*\*Data Preparation:\*\* Used Python and Pandas to inspect and prepare datasets for analysis.
+
+3\. \*\*Data Storage:\*\* Organized the raw datasets and loaded them into PostgreSQL.
+
+4\. \*\*SQL Analytics:\*\* Used SQL joins, aggregations, CTEs, date functions and window functions to develop analytical views.
+
+5\. \*\*Customer Segmentation:\*\* Implemented RFM analysis to classify customers based on purchasing behaviour.
+
+6\. \*\*Business Intelligence:\*\* Connected Power BI to PostgreSQL and developed four interactive dashboard pages.
+
+7\. \*\*Insight Generation:\*\* Analyzed business performance across revenue, customers, products, payments and delivery operations.
+
+
+
+\---
+
+
+
+\## 3. Technology Stack
+
+
+
+| Technology | Purpose |
 
 |---|---|
 
@@ -132,17 +98,15 @@ The project combines Python-based data inspection, PostgreSQL-based data managem
 
 | Pandas | Data manipulation and analysis |
 
-| PostgreSQL | Database management and analytical processing |
+| PostgreSQL | Relational data storage and querying |
 
-| SQL | Data transformation and business analysis |
+| SQL | Data transformation and analytical views |
 
-| Microsoft Power BI | Interactive business intelligence dashboards |
+| Microsoft Power BI | Interactive dashboards and reporting |
 
-| DAX | KPI calculations and analytical measures |
+| DAX | Business measures and KPI calculations |
 
-| Git | Version control |
-
-| GitHub | Project hosting and documentation |
+| Git \& GitHub | Version control and project documentation |
 
 
 
@@ -150,149 +114,89 @@ The project combines Python-based data inspection, PostgreSQL-based data managem
 
 
 
-## 4. Dashboard Architecture
+\## 4. Dashboard Overview
 
 
 
-The DataPulse dashboard is organized into four analytical sections.
+The DataPulse Power BI report contains four analytical sections.
 
 
 
-### Page 1 â€“ Executive Overview
+\### 4.1 Executive Dashboard
 
 
 
-Provides a consolidated overview of the overall e-commerce business.
+Provides a high-level overview of overall business performance.
 
 
 
-**Business questions addressed:**
+Key metrics and analysis:
 
-\- What is the overall revenue generated?
+\- Total Revenue
 
-\- How many orders and customers are represented?
+\- Total Orders
 
-\- What is the average order value?
+\- Total Customers
 
-\- How does revenue change month over month?
+\- Average Order Value
 
-\- Which product categories contribute most to revenue?
+\- On-Time Delivery Percentage
 
-\- How is payment value distributed across payment methods?
+\- Delayed Orders
 
+\- Monthly Revenue Trends
 
-
-**Key visuals:**
-
-\- Total Revenue KPI
-
-\- Total Orders KPI
-
-\- Total Customers KPI
-
-\- Average Order Value KPI
-
-\- Monthly Revenue Trend
-
-\- Top Product Categories by Revenue
+\- Top 10 Product Categories by Revenue
 
 \- Revenue Distribution by Payment Method
 
 
 
-### Page 2 â€“ Customer Intelligence & Segmentation
+!\[Executive Dashboard](screenshots/executive\_dashboard.png)
 
 
 
-Analyzes customer purchasing behaviour and identifies opportunities to improve customer retention.
+\### 4.2 Customer Intelligence \& Segmentation
 
 
 
-**Business questions addressed:**
-
-\- How many customers are one-time buyers?
-
-\- How many customers make repeat purchases?
-
-\- Which customer segments generate the most revenue?
-
-\- How frequently do customers purchase?
-
-\- How recently have customers made their purchases?
+Analyzes customer purchasing behaviour and identifies valuable customer segments using RFM analysis.
 
 
 
-**Key analytical components:**
+Key metrics and analysis:
 
-\- Total Customer Count
+\- Total Customers
 
-\- Repeat Customer Count
+\- One-Time Customers
 
-\- One-Time Customer Count
+\- Repeat Customers
 
 \- Average Customer Spending
-
-\- Customer Segment Distribution
 
 \- Revenue by Customer Segment
 
 \- Customer Purchase Frequency
 
+\- Customer Segment Distribution
+
 \- Customer Recency Score Distribution
 
 
 
-**RFM Analysis**
+!\[Customer Intelligence Dashboard](screenshots/customer\_intelligence.png)
 
 
 
-Implemented Recency, Frequency and Monetary analysis to classify customers into six segments:
+\### 4.3 Delivery \& Operations Analysis
 
 
 
-\- Champions
-
-\- Loyal Customers
-
-\- Potential Loyalists
-
-\- At Risk
-
-\- Lost Customers
-
-\- Others
+Evaluates delivery efficiency and identifies geographical areas experiencing delivery issues.
 
 
 
-This segmentation helps identify valuable customers and groups that may require retention-focused business strategies.
-
-
-
-### Page 3 â€“ Delivery & Operations Analysis
-
-
-
-Evaluates delivery efficiency and identifies geographical and monthly delivery performance patterns.
-
-
-
-**Business questions addressed:**
-
-\- What percentage of delivered orders arrived on time?
-
-\- How many orders experienced delivery delays?
-
-\- Which states have higher delivery delay percentages?
-
-\- Which states contribute the highest number of delayed orders?
-
-\- How does delivery performance change over time?
-
-\- What is the average delivery delay?
-
-
-
-**Key visuals:**
+Key metrics and analysis:
 
 \- Total Delivered Orders
 
@@ -302,211 +206,53 @@ Evaluates delivery efficiency and identifies geographical and monthly delivery p
 
 \- Delivery Delay Rate
 
-\- Average Delivery Delay in Days
+\- Delivery Delay Percentage by State
 
 \- Monthly On-Time vs Delayed Orders
 
-\- Delivery Delay Percentage by State
-
 \- Delayed Orders by State
 
-\- On-Time Deliveries by State
+\- Geographical Delivery Performance
 
 
 
-### Page 4 â€“ Product & Payment Insights
+!\[Delivery Operations Dashboard](screenshots/delivery\_operations.png)
 
 
 
-Evaluates product category performance and customer payment behaviour.
+\### 4.4 Product \& Payment Insights
 
 
 
-**Business questions addressed:**
-
-\- Which product categories generate the highest revenue?
-
-\- Which categories have the highest sales volume?
-
-\- How is payment value distributed across payment methods?
-
-\- Which payment methods have higher average payment values?
-
-\- How do product categories compare in terms of revenue contribution?
+Examines product category performance, sales volume and customer payment preferences.
 
 
 
-**Key visuals:**
-
-\- Total Product Revenue
+Key metrics and analysis:
 
 \- Total Items Sold
+
+\- Total Product Revenue
 
 \- Total Payment Value
 
 \- Number of Payment Methods
 
-\- Top 10 Product Categories by Revenue
-
-\- Revenue Distribution by Payment Method
+\- Average Payment Value by Method
 
 \- Top 10 Product Categories by Items Sold
 
-\- Average Payment Value by Method
+\- Top 10 Product Categories by Revenue
 
 \- Product Category Revenue vs Sales Volume
 
 \- Product Category Revenue Contribution
 
+\- Revenue Distribution by Payment Method
 
 
-\---
 
-
-
-## 5. Key Analytical Findings
-
-
-
-The analysis revealed several important patterns in the Olist e-commerce dataset.
-
-
-
-### A. Customer Behaviour
-
-
-
-\- Identified **96,096 unique customers**.
-
-\- **93,099 customers** made only one purchase.
-
-\- **2,997 customers** made repeat purchases.
-
-\- The customer purchase frequency analysis showed that the business had a very high proportion of one-time buyers.
-
-\- RFM segmentation identified At Risk customers as the largest revenue-contributing segment in the final segmentation output.
-
-
-
-**Business implication:** Customer retention and repeat-purchase strategies represent an important opportunity to improve long-term customer engagement.
-
-
-
-### B. Delivery Performance
-
-
-
-\- Analyzed approximately **96,470 delivered orders** with valid delivery timestamps.
-
-\- **88,644 orders** were delivered on time.
-
-\- **7,826 orders** experienced delivery delays.
-
-\- Overall on-time delivery performance was approximately **91.89%**.
-
-\- Delivery delay rate was approximately **8.11%**.
-
-\- Average delay among delayed orders was approximately **9.55 days**.
-
-
-
-**Business implication:** Although most eligible orders were delivered on time, delayed deliveries still represent an operational area that requires attention.
-
-
-
-### C. Geographical Delivery Analysis
-
-
-
-The state-wise analysis revealed differences between delivery delay percentage and absolute delayed order volume.
-
-
-
-| State | Delay Percentage | Delayed Orders |
-
-|---|---:|---:|
-
-| AL | 23.93% | 95 |
-
-| MA | 19.67% | 141 |
-
-| PI | 15.97% | 76 |
-
-| CE | 15.32% | 196 |
-
-| RJ | 13.47% | 1,664 |
-
-| SP | 5.89% | 2,387 |
-
-| RO | 2.88% | 7 |
-
-
-
-**Business implication:** AL has the highest delay percentage, while SP has the highest delayed order volume. Operational decisions should consider both relative delay rates and absolute order volumes.
-
-
-
-### D. Product Performance
-
-
-
-The highest-revenue product categories included:
-
-
-
-| Product Category | Revenue (Approx.) |
-
-|---|---:|
-
-| Beauty & Health | R$1.26M |
-
-| Watches & Gifts | R$1.21M |
-
-| Bed, Bath & Table | R$1.04M |
-
-| Sports & Leisure | R$988K |
-
-| Computers & Accessories | R$912K |
-
-
-
-**Business implication:** These categories represent important revenue contributors and can be examined further when planning product-focused business strategies.
-
-
-
-### E. Payment Analysis
-
-
-
-The payment analysis covered approximately **105,886 payment records**.
-
-
-
-| Payment Method | Share of Payment Records |
-
-|---|---:|
-
-| Credit Card | 73.92% |
-
-| Boleto | 19.04% |
-
-| Voucher | 5.56% |
-
-| Debit Card | 1.47% |
-
-| Not Defined | Remaining share |
-
-
-
-Total payment value analyzed was approximately **R$16.01 million**.
-
-
-
-**Business implication:** Credit cards dominate payment activity, indicating that they are the most frequently used payment method in the analyzed dataset.
-
-
-
-*Note: Payment-record percentages represent the distribution of payment records, not the percentage share of total payment revenue.*
+!\[Product and Payment Dashboard](screenshots/product\_payment\_insights.png)
 
 
 
@@ -514,46 +260,495 @@ Total payment value analyzed was approximately **R$16.01 million**.
 
 
 
-## 6. Business Value and Outcomes
+\## 5. Key Analytical Findings
 
 
 
-DataPulse demonstrates how raw transactional data can be transformed into structured business intelligence.
+The analysis produced several useful business findings.
 
 
 
-The project provides the following analytical value:
+\### Business Performance
+
+\- Total payment value was approximately \*\*R$16.01 million\*\*.
+
+\- The dataset contained \*\*99,441 orders\*\*.
+
+\- Total product revenue based on item prices was approximately \*\*R$13.59 million\*\*.
 
 
 
-**Centralized Business Monitoring**
+\### Customer Behaviour
+
+\- Identified \*\*96,096 unique customers\*\*.
+
+\- \*\*93,099 customers\*\* made one purchase.
+
+\- \*\*2,997 customers\*\* made repeat purchases.
+
+\- RFM analysis classified customers into six segments: Champions, Loyal Customers, Potential Loyalists, At Risk, Lost Customers and Others.
+
+\- At Risk customers represented a significant revenue opportunity, contributing approximately \*\*R$5.48 million\*\* in historical customer spending.
 
 
 
-Consolidates important business KPIs into a four-page interactive dashboard.
+\### Delivery Performance
+
+\- Analyzed \*\*96,470 delivered orders\*\* with valid delivery timestamps.
+
+\- \*\*88,644 orders\*\* were delivered on time.
+
+\- The on-time delivery rate was approximately \*\*91.89%\*\*.
+
+\- \*\*7,826 orders\*\* were delayed, representing approximately \*\*8.11%\*\*.
+
+\- Alagoas (AL) recorded the highest delay percentage at approximately \*\*23.93%\*\*.
+
+\- São Paulo (SP) had the highest number of delayed orders, with \*\*2,387\*\*.
 
 
 
-**Customer Retention Insights**
+\### Product \& Payment Performance
+
+\- Total items sold were approximately \*\*112,650\*\*.
+
+\- Beauty \& Health was the highest-revenue product category, generating approximately \*\*R$1.26 million\*\*.
+
+\- Watches \& Gifts generated approximately \*\*R$1.21 million\*\*.
+
+\- Credit cards accounted for approximately \*\*78.34%\*\* of total payment value, making them the dominant payment method.
 
 
 
-Identifies one-time buyers, repeat buyers and RFM customer segments to support customer retention analysis.
+\---
 
 
 
-**Operational Performance Monitoring**
+\## 6. Business Outcomes \& Value
 
 
 
-Highlights delivery delays, regional differences and monthly delivery performance patterns.
+The project demonstrates how transactional data can be converted into practical business intelligence.
 
 
 
-**Product Revenue Analysis**
+| Business Area | Insight Generated | Potential Business Value |
+
+|---|---|---|
+
+| Revenue | Identified revenue trends and leading product categories | Support sales planning and product strategy |
+
+| Customer Analytics | Identified repeat customers and RFM segments | Help prioritize customer retention initiatives |
+
+| Delivery Operations | Identified states with higher delivery delay rates | Support logistics improvement and operational monitoring |
+
+| Product Performance | Compared product revenue and sales volume | Help identify high-performing product categories |
+
+| Payment Analytics | Identified preferred payment methods | Support payment strategy and transaction analysis |
 
 
 
-Identifies high-performing product categories and compares revenue
+The analysis highlights opportunities to improve customer retention, monitor delivery performance, optimize product decisions and strengthen business reporting.
 
+
+
+\---
+
+
+
+\## 7. Project Structure
+
+
+
+```text
+
+DataPulse/
+
+│
+
+├── data/
+
+│   └── raw/                  # Local raw datasets (not tracked by Git)
+
+│
+
+├── dbt/                      # dbt project directory
+
+│
+
+├── docs/
+
+│   └── data\_inspection\_report.txt
+
+│
+
+├── powerbi/
+
+│   └── DataPulse.pbix
+
+│
+
+├── screenshots/
+
+│   ├── executive\_dashboard.png
+
+│   ├── customer\_intelligence.png
+
+│   ├── delivery\_operations.png
+
+│   └── product\_payment\_insights.png
+
+│
+
+├── sql/
+
+│   └── analytics\_views.sql
+
+│
+
+├── src/
+
+│   ├── inspect\_data.py
+
+│   └── load\_data.py
+
+│
+
+├── tests/
+
+│
+
+├── .env                      # Local configuration (not tracked)
+
+├── .gitignore
+
+└── README.md
+
+```
+
+
+
+\---
+
+
+
+\## 8. Analytical Techniques Implemented
+
+
+
+\*\*Python \& Pandas\*\*
+
+\- Dataset inspection
+
+\- Data structure and quality checks
+
+\- Data preparation
+
+
+
+\*\*PostgreSQL \& SQL\*\*
+
+\- Multi-table joins
+
+\- Aggregations and grouping
+
+\- Common Table Expressions (CTEs)
+
+\- Date and time analysis
+
+\- Window functions
+
+\- Analytical SQL views
+
+\- Customer-level aggregation
+
+
+
+\*\*Customer Segmentation\*\*
+
+\- Recency
+
+\- Frequency
+
+\- Monetary value
+
+\- RFM scoring using NTILE
+
+\- Customer segment classification
+
+
+
+\*\*Power BI \& DAX\*\*
+
+\- KPI cards and calculated measures
+
+\- Revenue and customer analysis
+
+\- Delivery performance visualization
+
+\- Product and payment comparisons
+
+\- Interactive slicers and dashboards
+
+
+
+\---
+
+
+
+\## 9. Dataset
+
+
+
+\*\*Source:\*\* Brazilian E-Commerce Public Dataset by Olist
+
+
+
+The dataset contains information about:
+
+\- Customers
+
+\- Orders
+
+\- Order items
+
+\- Products
+
+\- Payments
+
+\- Sellers
+
+\- Geolocation
+
+\- Product category translations
+
+\- Customer reviews
+
+
+
+The dataset is publicly available through Kaggle:
+
+
+
+\[Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+
+
+\*\*Note:\*\* The original CSV datasets are excluded from this repository to keep the repository lightweight. Download the dataset from the source and place the required CSV files inside the `data/raw/` directory before running the data-loading scripts.
+
+
+
+\---
+
+
+
+\## 10. How to Run the Project
+
+
+
+\### Prerequisites
+
+\- Python 3.x
+
+\- PostgreSQL
+
+\- Microsoft Power BI Desktop
+
+\- Git
+
+
+
+\### Step 1: Clone the repository
+
+
+
+```bash
+
+git clone https://github.com/Harvansh26/DataPulse-Ecommerce-Analytics.git
+
+cd DataPulse-Ecommerce-Analytics
+
+```
+
+
+
+\### Step 2: Create a virtual environment
+
+
+
+```bash
+
+python -m venv .venv
+
+```
+
+
+
+Activate it on Windows PowerShell:
+
+
+
+```powershell
+
+.\\.venv\\Scripts\\Activate.ps1
+
+```
+
+
+
+\### Step 3: Install dependencies
+
+
+
+Install the required Python packages used by the project:
+
+
+
+```bash
+
+pip install pandas sqlalchemy psycopg2-binary python-dotenv
+
+```
+
+
+
+\### Step 4: Configure PostgreSQL
+
+
+
+Create a PostgreSQL database named:
+
+
+
+```sql
+
+CREATE DATABASE datapulse;
+
+```
+
+
+
+Configure your local database credentials in the `.env` file according to the connection settings used by the Python scripts.
+
+
+
+\### Step 5: Prepare the dataset
+
+
+
+Download the Olist dataset and place the required CSV files in:
+
+
+
+```text
+
+data/raw/
+
+```
+
+
+
+\### Step 6: Run the Python scripts
+
+
+
+```bash
+
+python src/inspect\_data.py
+
+python src/load\_data.py
+
+```
+
+
+
+\### Step 7: Create analytical SQL views
+
+
+
+Execute the SQL statements in:
+
+
+
+```text
+
+sql/analytics\_views.sql
+
+```
+
+
+
+Ensure the raw tables have been loaded into PostgreSQL before executing the analytical views.
+
+
+
+\### Step 8: Open the Power BI dashboard
+
+
+
+Open:
+
+
+
+```text
+
+powerbi/DataPulse.pbix
+
+```
+
+
+
+Configure the PostgreSQL connection for your local environment if prompted.
+
+
+
+\---
+
+
+
+\## 11. Important Notes
+
+
+
+\- Revenue figures are presented in Brazilian Real (BRL).
+
+\- Total payment value and product revenue are different metrics: payment value includes payment transactions, whereas product revenue is calculated from product item prices.
+
+\- Delivery analysis uses delivered orders with valid delivery timestamps.
+
+\- RFM segmentation uses the dataset's historical observation date of 18 October 2018 as its reference date.
+
+\- The dashboards provide historical and descriptive analytics; they are not predictive forecasting models.
+
+
+
+\---
+
+
+
+\## 12. Author
+
+
+
+\*\*Harvansh Singh Dhanjal\*\*
+
+
+
+Master of Computer Applications (MCA)
+
+
+
+GitHub: \[@Harvansh26](https://github.com/Harvansh26)
+
+
+
+Project: \[DataPulse – E-Commerce Analytics](https://github.com/Harvansh26/DataPulse-Ecommerce-Analytics)
+
+
+
+\---
+
+
+
+\*DataPulse — Turning transactional data into business intelligence.\*
 
